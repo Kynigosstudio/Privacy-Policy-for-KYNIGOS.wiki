@@ -32,7 +32,7 @@ By accessing or using the KYNIGOS app, you acknowledge that you have read this P
 
 IX. Intellectual Property Rights
 
-All content, including but not limited to the design, writing, stories, graphics, images, sound, and all other material contained within the KYNIGOS app is protected under copyright laws and is the property of Obscure Sun Studio. No portion of the content may be copied, reproduced, transmitted, derived, or used in any shape or form without the prior written permission of Kynigos Studio. Unauthorized use of the copyrighted content may violate copyright, trademark, and other applicable laws, and could result in criminal or civil penalties.
+All content, including but not limited to the design, writing, stories, graphics, images, sound, and all other material contained within the KYNIGOS app is protected under copyright laws and is the property of Kynigos Studio. No portion of the content may be copied, reproduced, transmitted, derived, or used in any shape or form without the prior written permission of Kynigos Studio. Unauthorized use of the copyrighted content may violate copyright, trademark, and other applicable laws, and could result in criminal or civil penalties.
 
 X. Trigger Warning: Kynigos
 
@@ -41,17 +41,21 @@ triggering to some users. We want to provide you with a fair warning
 about the presence of mature language, violence, gore, and sexual
 content within the app.
 
+
 • Mature Language: The app may include strong language,
 offensive slurs, and explicit dialogues that may be unsuitable for
 sensitive individuals.
+
 
 • Violence: "Kynigos" may depict graphic scenes of violence,
 including but not limited to physical confrontations, fights, and
 intense combat situations.
 
+
 • Gore: The app may feature explicit and disturbing imagery
 depicting blood, injuries, and other graphic elements related to
 violence.
+
 
 • Sexual Content: "Kynigos" may contain explicit or suggestive
 content, including nudity, sexual themes, and sexualized
