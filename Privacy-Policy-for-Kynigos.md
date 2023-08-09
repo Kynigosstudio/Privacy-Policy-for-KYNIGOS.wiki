@@ -44,12 +44,15 @@ content within the app.
 • Mature Language: The app may include strong language,
 offensive slurs, and explicit dialogues that may be unsuitable for
 sensitive individuals.
+
 • Violence: "Kynigos" may depict graphic scenes of violence,
 including but not limited to physical confrontations, fights, and
 intense combat situations.
+
 • Gore: The app may feature explicit and disturbing imagery
 depicting blood, injuries, and other graphic elements related to
 violence.
+
 • Sexual Content: "Kynigos" may contain explicit or suggestive
 content, including nudity, sexual themes, and sexualized
 characters.
