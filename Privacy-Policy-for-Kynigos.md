@@ -21,7 +21,7 @@ If you have any questions or comments about this Privacy Policy or our privacy p
 Kynigos Studio [kynigos.contact@gmail.com](mailto:kynigos.contact@gmail.com)
 
 VII. Acknowledgment and Consent
-By accessing or using the K-LOVE Stories app, you acknowledge that you have read this Privacy Policy and agree to be bound by it. If you do not agree with the terms of this Privacy Policy, please do not access or use the app.
+By accessing or using the KYNIGOS app, you acknowledge that you have read this Privacy Policy and agree to be bound by it. If you do not agree with the terms of this Privacy Policy, please do not access or use the app.
 
 IX. Intellectual Property Rights
 All content, including but not limited to the design, writing, stories, graphics, images, sound, and all other material contained within the KYNIGOS app is protected under copyright laws and is the property of Obscure Sun Studio. No portion of the content may be copied, reproduced, transmitted, derived, or used in any shape or form without the prior written permission of Obscure Sun Studio. Unauthorized use of the copyrighted content may violate copyright, trademark, and other applicable laws, and could result in criminal or civil penalties.
